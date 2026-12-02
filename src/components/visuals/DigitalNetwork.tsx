@@ -89,7 +89,7 @@ export function DigitalNetwork({ scrollProgress }: DigitalNetworkProps) {
     scene.add(rootGroup);
 
     // Deterministic seeded PRNG so topology is coherent on every load
-    let seed = 42019;
+    let seed = 26141;
     const rand = () => {
       seed = (seed * 16807) % 2147483647;
       return (seed - 1) / 2147483646;
