@@ -41,7 +41,7 @@ export interface AdditionalProject {
 export const FEATURED_PROJECTS: FeaturedProject[] = [
   {
     id: 'zaslon-qds',
-    code: 'SIH26141',
+    code: 'QDS',
     title: 'Zaslon-QDS',
     subtitle: 'Teleportation-Based Quantum Digital Signature & Attack Detection Lab',
     domain: 'Quantum Security · Cryptography',
@@ -113,7 +113,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
   },
   {
     id: 'chaincontrol',
-    code: 'SIH26125',
+    code: 'BLKC',
     title: 'ChainControl',
     subtitle: 'Decentralized Identity, Cryptographic RBAC & Defense Asset Governance',
     domain: 'Blockchain Security · Enterprise IAM',
@@ -249,7 +249,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
   },
   {
     id: 'ecdat-qrypta',
-    code: 'SIH PS 26164',
+    code: 'PQ Scanner',
     title: 'Post-Quantum Crypto-Agility Scanner — ECDAT (Qrypta)',
     subtitle: 'Deterministic Cryptographic Discovery, Mosca Risk & PQC Migration Planner',
     domain: 'Post-Quantum Cryptography · AppSec · GRC',
