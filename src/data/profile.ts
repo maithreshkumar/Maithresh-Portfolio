@@ -245,10 +245,10 @@ export const TIMELINE_ITEMS: TimelineItem[] = [
     id: 'eng-projects',
     period: '2026',
     category: 'Engineering',
-    title: 'Flagship Security Systems & Hackathon Prototypes',
-    organization: 'Smart India Hackathon & Independent Engineering',
+    title: 'Flagship Security Systems & Research Prototypes',
+    organization: 'Independent Security & Systems Engineering',
     summary:
-      'Architected and built full-stack prototypes for Zaslon-QDS (SIH26141), ChainControl (SIH26125), Autonomous DFIR Investigator, ECDAT / Qrypta (SIH PS 26164), MetaShield, and Real-Time Voice Cloning Detection.',
+      'Architected and built full-stack systems for Zaslon-QDS, ChainControl, AI-Powered Autonomous Digital Forensics Investigator, Post-Quantum Crypto-Agility Scanner (ECDAT), MetaShield, and Real-Time Voice Cloning Detection.',
     highlights: ['Quantum Teleportation QDS', 'Hyperledger Besu QBFT', 'Case-Isolated DFIR RAG', 'PQC Migration DAG'],
   },
   {

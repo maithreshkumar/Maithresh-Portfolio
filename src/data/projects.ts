@@ -41,9 +41,9 @@ export interface AdditionalProject {
 export const FEATURED_PROJECTS: FeaturedProject[] = [
   {
     id: 'zaslon-qds',
-    code: 'SIH26141',
+    code: 'QDS-01',
     title: 'Zaslon-QDS',
-    subtitle: 'Teleportation-Based Quantum Digital Signature & Attack Detection Lab',
+    subtitle: 'Quantum Digital Signature Security System',
     domain: 'Quantum Security · Cryptography',
     diagram: 'zaslon',
     accent: 'violet',
@@ -113,14 +113,14 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
   },
   {
     id: 'chaincontrol',
-    code: 'SIH26125',
+    code: 'BLK-02',
     title: 'ChainControl',
-    subtitle: 'Decentralized Identity, Cryptographic RBAC & Defense Asset Governance',
+    subtitle: 'Blockchain-Based Security and Asset Management Platform',
     domain: 'Blockchain Security · Enterprise IAM',
     diagram: 'chaincontrol',
     accent: 'cyan',
     overview:
-      'An enterprise decentralized identity, role-based access control, and physical/digital defense asset governance platform built for Bharat Electronics Limited (BEL Problem Statement 26125) on a private 4-node Hyperledger Besu network.',
+      'An enterprise decentralized identity, role-based access control, and physical/digital defense asset governance platform built on a private 4-node Hyperledger Besu network.',
     problem:
       'Centralized identity and asset databases create single points of failure where privileged administrators or compromised DBAs can silently alter ownership records, bypass approvals, or forge custody logs.',
     solution:
@@ -249,14 +249,14 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
   },
   {
     id: 'ecdat-qrypta',
-    code: 'SIH PS 26164',
-    title: 'Post-Quantum Crypto-Agility Scanner — ECDAT (Qrypta)',
+    code: 'PQC-04',
+    title: 'Post-Quantum Crypto-Agility Scanner (ECDAT)',
     subtitle: 'Deterministic Cryptographic Discovery, Mosca Risk & PQC Migration Planner',
     domain: 'Post-Quantum Cryptography · AppSec · GRC',
     diagram: 'ecdat',
     accent: 'emerald',
     overview:
-      'An intentionally deterministic enterprise cryptographic discovery and post-quantum migration-analysis platform built for SIH Problem Statement 26164—avoiding LLM guesswork in risk classification and migration mapping.',
+      'An intentionally deterministic enterprise cryptographic discovery and post-quantum migration-analysis platform (Qrypta / ECDAT)—avoiding LLM guesswork in risk classification and migration mapping.',
     problem:
       'Organizations preparing for NIST FIPS 203/204/205 and Harvest-Now-Decrypt-Later (HNDL) threats lack visibility into where RSA, ECDSA, and weak symmetric modes are embedded and which dependencies block safe post-quantum transition.',
     solution:
@@ -309,7 +309,7 @@ export const FEATURED_PROJECTS: FeaturedProject[] = [
         detail: 'Explicitly documented on the roadmap in IMPLEMENTATION_MAP.md; not presented as complete.',
       },
     ],
-    repoStatusNote: 'Verified local prototype (SIH PS 26164 / Qrypta); not published on public GitHub.',
+    repoStatusNote: 'Verified local prototype (Qrypta / ECDAT); not published on public GitHub.',
   },
 ];
 
