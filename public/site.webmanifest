@@ -1,0 +1,16 @@
+{
+  "name": "Maithresh Kumar — Cybersecurity, AI Security & GRC Portfolio",
+  "short_name": "Maithresh Kumar",
+  "description": "Personal portfolio of S. Maithresh Kumar covering Cybersecurity Engineering, AI Security, Software Engineering, Research, and Governance, Risk & Compliance (GRC).",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#05070B",
+  "theme_color": "#05070B",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

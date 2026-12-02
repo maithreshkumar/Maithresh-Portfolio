@@ -1,0 +1,25 @@
+# Maithresh Kumar — Cybersecurity, AI Security, Software Engineering, Research & GRC
+
+> Official portfolio of S. Maithresh Kumar, B.Tech Cyber Security undergraduate at Malla Reddy University (2025–2029), Hyderabad, Telangana, India.
+
+## Core Focus Areas
+- Cybersecurity Engineering (cryptographic integrity, fail-closed RBAC, Wazuh SIEM, Wireshark, EVTX/Sigma threat hunting)
+- AI Security (case-isolated RAG, deterministic claim grounding, LLM safety routing, real-time audio deepfake detection)
+- Software Engineering (Python, FastAPI, Django REST Framework, React, TypeScript, MySQL, Redis, Docker Compose)
+- Cybersecurity Research (teleportation-based Quantum Digital Signatures, Post-Quantum Cryptography agility, RATS remote attestation)
+- Governance, Risk & Compliance (GRC) study and engineering alignment: DPDP Act, COPPA, FERPA, ISO/IEC 27001/27002/27005, NIST SP 800-53r5, NIST SP 800-37r2, CNSA 2.0
+
+## Featured Projects
+- Zaslon-QDS (SIH26141): Three-node teleportation-based Quantum Digital Signature research laboratory using NVIDIA CUDA-Q, SeQUeNCe, Qiskit Aer, FastAPI, MySQL, SHA-512, and Fisher/Holm statistical attack detection. https://github.com/maithreshkumar/Zaslon-QDS
+- ChainControl (SIH26125): Enterprise decentralized identity (did:ethr), cryptographic RBAC, and ERC-721 asset governance on a 4-node Hyperledger Besu QBFT network with Django DRF, MySQL reconciliation, Redis, and AES-256-GCM MinIO storage. https://github.com/maithreshkumar/ChainControl
+- AI-Powered Autonomous Digital Forensics Investigator: Full-stack DFIR platform with SHA-256/512 streaming hashing, append-only chain of custody, case-isolated 1024D MySQL hybrid RAG, pluggable LLM providers, and automated claim verification. https://github.com/maithreshkumar/Digital-Forensics
+- Post-Quantum Crypto-Agility Scanner — ECDAT / Qrypta (SIH PS 26164): Deterministic cryptographic discovery and post-quantum migration planner evaluating Mosca XYZ risk and mapping RSA/ECDSA to ML-KEM, ML-DSA, SLH-DSA, and AES-256-GCM.
+- Real-Time AI Voice Cloning & Deepfake Detection: https://github.com/maithreshkumar/Real-Time-Voice-Cloning-Detection
+- MetaShield (Metadata Sanitization & GDPR/CCPA/HIPAA/ISO 27001 Control Alignment): https://github.com/maithreshkumar/metashield
+- Evidence-First AI Support Agent with Deterministic Safety Routing: https://github.com/maithreshkumar/Hiver_amazon_support_agent
+
+## Verified Links & Contact
+- Email: maithreshkumar08@gmail.com
+- GitHub: https://github.com/maithreshkumar
+- LinkedIn: https://www.linkedin.com/in/maithresh-kumar-9b1b58380/
+- Resume PDF: https://maithreshkumar.vercel.app/Maithresh-Kumar-Resume.pdf
