@@ -22,4 +22,4 @@
 - Email: maithreshkumar08@gmail.com
 - GitHub: https://github.com/maithreshkumar
 - LinkedIn: https://www.linkedin.com/in/maithresh-kumar-9b1b58380/
-- Resume PDF: https://maithreshkumar.vercel.app/Maithresh-Kumar-Resume.pdf
+- Resume PDF: https://maithresh-portfolio.vercel.app/Maithresh-Kumar-Resume.pdf

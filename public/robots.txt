@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
 
-# Update domain if deploying to a custom domain or different *.vercel.app URL
-Sitemap: https://maithreshkumar.vercel.app/sitemap.xml
+Sitemap: https://maithresh-portfolio.vercel.app/sitemap.xml
